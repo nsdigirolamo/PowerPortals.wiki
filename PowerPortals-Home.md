@@ -14,7 +14,7 @@ If the portal is built correctly and is still not registering, try clearing bloc
 ## Other Features
 * `/portals <pageNumber>` provides a list of portals a player owns. If the player has permission, they can use `/portals all` and see a list of all portals.
 * `/ppassword <portalName> set <password>` lets a player set a password for their portal. Players will only be able to link to a password protected portal if they know the password. `/ppassword <portalName> delete` removes the portal's password.
-* `/pwarp <portalName>` warps a player to a powerportal without having to activate an entrance portal first. This command bypasses portal passwords, so players do not have permission to use this command by default.
+* `/pwarp <portalName>` warps a player to a powerportal without having to activate an entrance portal first. Players do not have permission to use this command by default.
 
 
 
